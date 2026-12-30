@@ -2,7 +2,7 @@
 
 **Building AI-powered tools at the intersection of law, data, and automation.**
 
-Licensed New York attorney turned engineer. I build things that actually work — live products, not demos.
+I build legal technology that actually works — live products, not demos.
 
 ---
 
